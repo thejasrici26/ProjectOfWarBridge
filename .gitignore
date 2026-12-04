@@ -1,9 +1,16 @@
 node_modules/
 dist/
 build/
+/playwright-report/
+/test-results/
 .cache/
+# Local environment files; keep the safe template as the only tracked exception.
 .env*
+!.env.example
 .vite/
+*.db
+__pycache__/
+*.py[cod]
 vite.config.*.timestamp-*
 *.tsbuildinfo
 *-debug.log*
