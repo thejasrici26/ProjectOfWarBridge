@@ -1,7 +1,9 @@
 {
+  "title": "WarBridge | Emergency Support Coordination",
   "description": "Connects displaced people with verified shelters, hosts, food, and healthcare while routing help requests and emergency alerts to human responders.",
+  "language": "en",
   "robots": {
-    "index": false
+    "index": true
   },
   "accessibility": {
     "addBypassLinks": false,
